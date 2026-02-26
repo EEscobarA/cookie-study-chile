@@ -1,0 +1,15 @@
+{
+  "name": "cookie-study-chile",
+  "version": "1.0.0",
+  "description": "Cookie banner study for top 100 Chilean companies",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "test-one": "node scraper.js --test"
+  },
+  "dependencies": {
+    "puppeteer": "^24.37.5",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
